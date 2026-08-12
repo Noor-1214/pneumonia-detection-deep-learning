@@ -208,7 +208,3 @@ The original experiments were conducted using GPU compute infrastructure. Paths 
 The source code in this repository has been reorganised from the dissertation implementation into reusable scripts while preserving the original experimental workflow.
 
 The RSNA dataset and trained model weights are not distributed with this repository due to their size.
-
-## Dissertation
-
-The full MSc dissertation is included in the `dissertation/` directory for additional information about the methodology, experiments, results and discussion.
