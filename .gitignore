@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Datasets
+data/
+dataset/
+datasets/
+*.dcm
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs
+runs/
+yolo_results/
+yolo_cls_results/
+test_reports/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
